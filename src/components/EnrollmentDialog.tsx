@@ -161,7 +161,7 @@ Qualification: ${formData.qualification}
                 id="age"
                 type="number"
                 placeholder="Your age"
-                min="16"
+                min="3"
                 max="100"
                 value={formData.age}
                 onChange={(e) => handleInputChange("age", e.target.value)}
